@@ -1,0 +1,484 @@
+{
+  "generated_at": "2026-05-13",
+  "client": "Mamutex.cz",
+  "category": "Regály, úložné systémy",
+  "seed_keywords": ["regály", "úložné systémy", "kovové regály"],
+  "players": [
+    {
+      "slug": "mamutex",
+      "name": "Mamutex.cz",
+      "url": "https://www.mamutex.cz",
+      "role": "client",
+      "hero_hook": "Síla v organizaci. Pořádek není náhoda.",
+      "current_promo": "Akce - výprodej KLASIK, slevy 11 až 38 percent na vybrané kovové regály",
+      "promo_strength": "stredny",
+      "usp": [
+        "Záruka 7 let standardne, 10 let pre registrovaných v MAMUTEX+",
+        "Garance nepoškozeného doručení s výmenou pri poškodení",
+        "Náhradní díly skladem po dlhé roky",
+        "Testováno v praxi v reálnych podmienkach",
+        "Česká firma s osobným odberom v Divišově"
+      ],
+      "top_categories": ["Kovové regály", "Drevené regály", "Plastové regály", "Žebříky", "Príslušenstvo"],
+      "trust": ["Hodnotenia 5/5", "MAMUTEX+ vernostný program", "Ověřená Kvalita značka", "Česká firma"],
+      "cta_primary": "Do košíku",
+      "google_ads": {
+        "shopping_present": true,
+        "shopping_provider": "Mangolio (price comparison)",
+        "shopping_examples": ["Regál Mamutex 260x120x40 cm - 153 EUR", "Regál Mamutex 220x150x40 cm - 181 EUR", "Regál Mamutex 180x120x60 cm - 175 EUR"],
+        "text_ads_present": false,
+        "note": "3 zo 7 Shopping pozícií na SERP regály patrí Mamutexu cez Mangolio feed. Text ad ad chýba."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=mamutex&search_type=keyword_unordered"
+    },
+    {
+      "slug": "bazaroveregaly",
+      "name": "Bazarovéregály.cz",
+      "url": "https://www.bazaroveregaly.cz",
+      "role": "direct-competitor",
+      "hero_hook": "Kvalitní nové regály za bazarové ceny",
+      "current_promo": "JARNÍ VÝPRODEJ, zľavy 45 až 84 percent. Akčné balíčky 2x, 5x, 10x, 20x ks",
+      "promo_strength": "velmi_silny",
+      "usp": [
+        "Nové regály za bazarové ceny (pozičná hra na cene)",
+        "Akčné balíčky 2x až 20x kusov",
+        "Vysoká nosnosť 875 až 1600 kg",
+        "Palety regálov za veľkoobchodné ceny",
+        "Likvidácia skladu sekcia"
+      ],
+      "top_categories": ["Čierne regály", "Zinkované", "Lakované", "Akčné balíčky 3-5-10-20 ks", "Profi 500kg", "Likvidácia skladu"],
+      "trust": ["Recenzie produktov 1-5 hviezd", "Skladová dostupnosť viditeľná", "Telefón +420 266 266 872"],
+      "cta_primary": "Do košíku, link na /---akce-vyprodej/",
+      "google_ads": {
+        "shopping_present": true,
+        "shopping_examples": ["AKCIA - Balíček 5x regál - 99,60 EUR", "Regál 180x60x40 kovový zinkovaný - 499 Kč", "Regál 200x100x40 nosnosť 875 kg - 790 Kč"],
+        "text_ads_present": false,
+        "note": "Silná Shopping presence cez Mangolio feed. Dual-jazyk CZ+SK."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=bazarov%C3%A9%20reg%C3%A1ly&search_type=keyword_unordered"
+    },
+    {
+      "slug": "bauhaus",
+      "name": "Bauhaus.cz",
+      "url": "https://www.bauhaus.cz",
+      "role": "big-box-competitor",
+      "hero_hook": "Využití dešťové vody, Pergoly, Zahradní kuchyně (sezónne, regály v menu)",
+      "current_promo": "Žiadna konkrétna regál akcia na homepage. Regalux Standard 4 police 599 Kč, Regalux Mega XXL 6 990 Kč",
+      "promo_strength": "slaby",
+      "usp": [
+        "Půjčovna nářadí",
+        "Montážní servis profesionálnej inštalácie",
+        "Přířez dřeva",
+        "Bezplatná půjčovna přívěsov",
+        "Heureka ověřeno zákazníky"
+      ],
+      "top_categories": ["Stavebniny", "Záhrada", "Náradie", "Regály a úložné systémy", "Stavebné stroje"],
+      "trust": ["Heureka ověřeno", "Multikanálová doprava PPL DPD DHL", "Zákaznícka linka 538 725 600"],
+      "cta_primary": "Do kategorie",
+      "google_ads": {
+        "shopping_present": true,
+        "shopping_examples": ["Regalux Standard 4 police - 599 Kč", "Regalux Mega XXL - 6 990 Kč"],
+        "text_ads_present": false,
+        "note": "Shopping cez priame produktové listingy, žiadna agresívna regál promo."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=bauhaus%20cz&search_type=keyword_unordered"
+    },
+    {
+      "slug": "obi",
+      "name": "OBI.cz",
+      "url": "https://www.obi.cz",
+      "role": "big-box-competitor",
+      "hero_hook": "Nepotvrdené (WebFetch blokovaný anti-bot)",
+      "current_promo": "AR Shelving Kovový regál RIVET antracitový 949 Kč (Shopping listing)",
+      "promo_strength": "neoverene",
+      "usp": ["Hobby market sieť s prevádzkami", "Online + rezervácia v predajni"],
+      "top_categories": ["Stavebniny", "Záhrada", "Nábytok vrátane regálov"],
+      "trust": ["Sieť kamenných predajní", "Heureka prepojenie"],
+      "cta_primary": "Koupit online alebo Rezervovat v prodejne",
+      "google_ads": {
+        "shopping_present": true,
+        "shopping_examples": ["AR Shelving Kovový regál RIVET - 949 Kč"],
+        "text_ads_present": false,
+        "note": "Konzervatívna Shopping presence. OBI brand chip viditeľný v SERP."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=obi%20cz&search_type=keyword_unordered"
+    },
+    {
+      "slug": "hornbach",
+      "name": "Hornbach.cz",
+      "url": "https://www.hornbach.cz",
+      "role": "big-box-competitor",
+      "hero_hook": "Kovové regály pro váš projekt v e-shopu HORNBACH",
+      "current_promo": "Kovové regály Kovona s dopravou zdarma. 183 produktov v kategórii.",
+      "promo_strength": "stredny",
+      "usp": [
+        "Doprava zdarma od 1 500 Kč",
+        "Online + rezervácia v predajni",
+        "Nosnosť 320 až 2 400 kg",
+        "Záruka trvale nízkych cien",
+        "Viac ako 30 rokov skúseností"
+      ],
+      "top_categories": ["Kovona Futur pozinkované", "Kaiserthal Heavy Rack", "Kovona Praktik zásuvné", "Industrial drevené police"],
+      "trust": ["Užívateľské hodnotenia 5 hviezd", "Bezpečnostný certifikát VET", "30+ rokov"],
+      "cta_primary": "Koupit online alebo Rezervovat v prodejne",
+      "google_ads": {
+        "shopping_present": true,
+        "shopping_examples": ["Kovový regál KAISERTHAL Heavy Rack - viac cien", "Kovový zásuvný regál Kaiserthal 1580x800x350 - 749 Kč"],
+        "text_ads_present": false,
+        "note": "Stabilná Shopping presence cez vlastný feed."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=hornbach%20cz&search_type=keyword_unordered"
+    },
+    {
+      "slug": "trestles",
+      "name": "Trestles-shop.cz",
+      "url": "https://www.trestles-shop.cz",
+      "role": "specialist-competitor",
+      "hero_hook": "Česká výroba 30+ rokov. RNDU-KUI SUPER HIT od 499 Kč.",
+      "current_promo": "Jen dnes do půlnoci jarní akce -10 percent na nezľavnené zbožie s kódom JARO10. Profi regály so zľavami 20 až 60 percent. NICEBOY darček ku RR1 a RNC.",
+      "promo_strength": "velmi_silny",
+      "usp": [
+        "Česká výroba 30+ rokov",
+        "Dve továrne Dětmarovice a Chotěboř",
+        "4000+ produktov v sortimente",
+        "Bezšroubové regály špecializácia",
+        "Záruka 10 rokov"
+      ],
+      "top_categories": ["Univerzálne regály", "Profesionálne", "Průmyslové", "Nekonečné", "Manipulácia", "Kovový nábytok"],
+      "trust": ["Reference MNG Best Canis Tatra ČEZ", "Google + Heureka recenzie", "Dedikovaný B2B zástupca"],
+      "cta_primary": "Do košíku, Detail, Stáhnout katalóg PDF Excel",
+      "google_ads": {
+        "shopping_present": true,
+        "shopping_examples": ["Profesionálny policový regál 181,83 EUR (Trestles.sk feed)"],
+        "text_ads_present": true,
+        "text_ad_headline": "Kovové regály Trestles, česká kvalita pre dílňu, garáž i sklad",
+        "note": "Trestles.sk feed bidduje aj na CZ SERP. Silný code JARO10 a darček mechanika."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=trestles&search_type=keyword_unordered"
+    },
+    {
+      "slug": "ceskeregaly",
+      "name": "ČeskéRegály.cz",
+      "url": "https://www.ceskeregaly.cz",
+      "role": "specialist-competitor",
+      "hero_hook": "Kvalitní kovové regály a regálové systémy Biedrax. Viac ako 12 000 kombinácií.",
+      "current_promo": "Doprava zdarma na vybrané modely vrátane Biedrax 60x90x120",
+      "promo_strength": "slaby",
+      "usp": [
+        "12 000+ kombinácií regálov",
+        "Nosnosť až 400 kg na policu",
+        "Bezšroubová montáž",
+        "Špecializácia šanony, manipulácia, nábytok",
+        "Konfigurátor online"
+      ],
+      "top_categories": ["Kovové regály laminované MDF OSB", "Manipulačná technika", "Kancelársky nábytok", "Regály na šanony", "Garáž a sklad"],
+      "trust": ["Firmy.cz badge", "Zákaznícke recenzie", "Transparentné kontakty"],
+      "cta_primary": "Do košíku, Konfigurátor",
+      "google_ads": {
+        "shopping_present": false,
+        "text_ads_present": false,
+        "organic_top": true,
+        "note": "ČeskéRegály držia silný organic top spot, ale nebidujú aktívne na Shopping ani text ads pre regály query."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=ceskeregaly&search_type=keyword_unordered"
+    },
+    {
+      "slug": "e-regaly",
+      "name": "E-regaly.cz (VARIMO)",
+      "url": "https://e-regaly.cz",
+      "role": "b2b-specialist",
+      "hero_hook": "Český výrobce regálových systémů. Zaměření, návrh a montáž zdarma.",
+      "current_promo": "Žiadna konkrétna spotrebiteľská zľava. B2B model, ceny od 2 217 Kč.",
+      "promo_strength": "ziadny",
+      "usp": [
+        "Vlastná výroba v ČR 15+ rokov",
+        "Riešenia na kľúč zaměření 2D návrh montáž revízie",
+        "5000+ B2B zákazníkov",
+        "Individuálny prístup na mieru",
+        "Spoľahlivá firma 2025 ocenenie"
+      ],
+      "top_categories": ["Policové", "Paletové", "Průmyslové", "Posuvné", "Dílenský nábytok", "Kartotéky"],
+      "trust": ["Český výrobek 2021 a 2025", "Spoľahlivá firma 2025", "Mestská knižnica Praha 8", "Štátny archív"],
+      "cta_primary": "Nezáväzná poptávka, Konfigurovať",
+      "google_ads": {
+        "shopping_present": false,
+        "text_ads_present": false,
+        "organic_top": true,
+        "note": "B2B leadgen model. Nesnažia sa o B2C Shopping."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=e-regaly%20varimo&search_type=keyword_unordered"
+    },
+    {
+      "slug": "regaly-net",
+      "name": "Regaly-NET.cz",
+      "url": "https://www.regaly-net.cz",
+      "role": "specialist-competitor",
+      "hero_hook": "Vyrábame v Česku. Tvoríme regály na mieru. Do 5 dní u vás.",
+      "current_promo": "Dopravné nad 4000 Kč zdarma. Lehký regál 5-policový: Ušetríte 36 percent (1 160 to 738 Kč). 5-policový lakovaný: Ušetríte 39 percent (1 470 to 899 Kč). AKČNÍ BALÍČEK 1+1 zdarma za 1 430 Kč.",
+      "promo_strength": "silny",
+      "usp": [
+        "Vyrábame v Česku",
+        "Regály na mieru",
+        "Do 5 dní u vás",
+        "Garancia spokojnosti",
+        "Dve fyzické vzorkovne"
+      ],
+      "top_categories": ["Regály do garáže domácnosti skladu obchodu", "Paletové", "Rudly a vozíky", "Akčné balíčky", "Nekonečné průmyslové"],
+      "trust": ["Vlastná výroba", "Vzorkovne Vsetín Halenkov", "Edukačné články"],
+      "cta_primary": "Detail, Vyhľadať",
+      "google_ads": {
+        "shopping_present": true,
+        "shopping_examples": ["AKČNÍ BALÍČEK 1+1 ZDARMA regálu 5-ti pol. lakovaný 180x90x40 150 kg - 1 430 Kč"],
+        "text_ads_present": false,
+        "note": "1+1 ZDARMA balíček je silný hook v Shopping."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=regaly-net&search_type=keyword_unordered"
+    },
+    {
+      "slug": "profiregaly",
+      "name": "Profiregaly.cz",
+      "url": "https://www.profiregaly.cz",
+      "role": "text-ad-competitor",
+      "hero_hook": "Levné skladové regály. Regály na míru, konfigurátor.",
+      "current_promo": "Nezistené z homepage, ale aktívna text ad kampaň.",
+      "promo_strength": "neoverene",
+      "usp": ["Konfigurátor online", "Široký výber pre súkromné aj priemyselné", "10 tis. návštev mesačne"],
+      "top_categories": ["Skladové regály", "Regály na mieru"],
+      "trust": ["10 tis. návštev mesačne (Google údaj)"],
+      "cta_primary": "Konfigurátor",
+      "google_ads": {
+        "shopping_present": false,
+        "text_ads_present": true,
+        "text_ad_headline": "Levné skladové regály. Regály na míru - konfigurátor",
+        "text_ad_body": "Velký výběr regálů s možností vlastní online konfigurace. Přehledný výběr podle použití. Regály pro soukromé skladování, nebo objemově větší pro průmysl.",
+        "note": "Top text ad pozícia na regály query. Konfigurátor je hook."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=profiregaly&search_type=keyword_unordered"
+    },
+    {
+      "slug": "wexta",
+      "name": "Wexta.cz",
+      "url": "https://www.wexta.cz",
+      "role": "text-ad-competitor",
+      "hero_hook": "Kovové regály online. Široký výběr ve všech rozměrech.",
+      "current_promo": "Akce: Sleva 10 percent na regály (visible v text ad sitelinks)",
+      "promo_strength": "stredny",
+      "usp": ["Široký výber rozmerov", "Zaručená spokojnosť", "Regály do sklepa garaže, policové, systémy pre váš sklad"],
+      "top_categories": ["Regály do sklepa", "Regály do garáže", "Policové regály", "Regálové systémy"],
+      "trust": ["Akce 10 percent ako trvalý hook"],
+      "cta_primary": "Objednejte online již dnes",
+      "google_ads": {
+        "shopping_present": false,
+        "text_ads_present": true,
+        "text_ad_headline": "Kovové regály online. Objednejte online již dnes",
+        "text_ad_body": "Široký výběr kovových regálů ve všech rozměrech. Zaručená spokojenost.",
+        "text_ad_sitelinks": ["Regály do sklepa i garáže", "Policové regály", "Regálové systémy pro váš sklad", "Kontakt"],
+        "text_ad_extension": "Akce: Sleva 10% na regály",
+        "note": "Najsilnejší promo signal v text ade. -10 percent visible aj v ad extension."
+      },
+      "meta_ads_library_link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=wexta&search_type=keyword_unordered"
+    }
+  ],
+  "gap_analysis_for_mamutex": {
+    "what_competitors_push_mamutex_does_not": [
+      "Balíčkovanie 1+1 alebo 2+1 (Regaly-NET, Bazarovéregály)",
+      "Time-limited code (Trestles JARO10 -10 percent, dnes do polnoci)",
+      "Free gift mechanika (Trestles dáva NICEBOY ku profi regálom)",
+      "Doprava zdarma nad threshold (Regaly-NET nad 4000 Kč, Hornbach od 1500 Kč)",
+      "Agresívna percentuálna sleva na hero úroveň (Bazarovéregály -45 až -84 percent)"
+    ],
+    "what_mamutex_has_competitors_do_not": [
+      "Záruka 10 rokov pre registrovaných v MAMUTEX+ (Trestles má 10 rokov ale podmienkové)",
+      "Náhradné diely skladom dlhé roky (unikátne, nikto neuvádza)",
+      "MAMUTEX+ vernostný program (žiadny iný hráč nemá loyalty)",
+      "Testováno v praxi (storytelling lever)"
+    ],
+    "where_mamutex_underperforms_in_paid": [
+      "Žiadny aktívny text ad na regály query. Profiregaly aj Wexta tam tlačia.",
+      "Shopping presence iba cez Mangolio (price comparison feed), nie cez vlastný feed.",
+      "Akcia 11 až 38 percent slabšia než Bazarovéregály 45 až 84 percent",
+      "Žiadna time-limited urgency v Shopping titles"
+    ],
+    "recommended_actions": [
+      {
+        "title": "Nasadiť MAMUTEX+ exklusiv akciu, napríklad MAMUTEX10 kód s -10 percent pre členov",
+        "logic": "Trestles JARO10 funguje ako urgency lever. Mamutex má loyalty program, môže ho monetizovať cez exklusiv kód a budovať email list.",
+        "format": "Banner na homepage, sticky countdown, Shopping title prefix AKCIA MAMUTEX10",
+        "kpi_impact": "Predpoklad +15 až +25 percent CTR na text ad, conversion lift na repeat buyers"
+      },
+      {
+        "title": "Naskočiť na 1+1 alebo 2+1 balíček mechaniku pre bestseller produkt",
+        "logic": "Regaly-NET aj Bazarovéregály toto silne tlačia. Vidieť v Shopping titles. Mamutex má sériu klasik regálov v akcii, prirodzený fit.",
+        "format": "Akcia 2 kusy v 1 košíku za cenu 1.7, alebo akčný 5-pack",
+        "kpi_impact": "Boost AOV o 30 až 80 percent na zasiahnutej transakcii"
+      },
+      {
+        "title": "Spustiť text ad na keyword regály a kovové regály",
+        "logic": "Profiregaly a Wexta majú text ad pozície na top SERP zadarmo, lebo Mamutex tam nebiduje. Headline môže byť Záruka 10 let na regály MAMUTEX+ s -10 percent exklusiv",
+        "format": "RSA s 15 headlinov a 4 description, sitelinks na Garáž, Sklep, Obchod, Domácnosť, callout extensions Záruka 10 let a Doprava nad 1500 Kč",
+        "kpi_impact": "Zachytí lower-funnel intent ktorý Shopping nesplňuje (info-research, configurator seekers)"
+      },
+      {
+        "title": "Pridať doprava zdarma nad threshold 2500 Kč ako trvalý hook",
+        "logic": "Hornbach 1500 Kč a Regaly-NET 4000 Kč to majú. Bauhaus tiež. Mamutex má AOV pravdepodobne nad 1500, threshold 2500 zvyšuje aj AOV.",
+        "format": "Sticky bar v hlavičke, Shopping callout extension, dopravné kalkulačka v košíku",
+        "kpi_impact": "Predpoklad +5 až +10 percent conversion rate, lift AOV"
+      },
+      {
+        "title": "Vlastný Google Shopping feed namiesto Mangolio",
+        "logic": "3 zo 7 top Shopping pozícií na regály patrí Mamutexu cez Mangolio feed. To znamená Mamutex platí Mangolio za click, nie priamo Google Ads. Vlastný feed cez Merchant Center by ušetril 20 až 40 percent CPC a otvoril PMax",
+        "format": "Merchant Center setup, vlastná PMax kampaň s feed only",
+        "kpi_impact": "Predpoklad 20 až 40 percent CPC zlepšenie, plný funnel viditeľnosť"
+      }
+    ]
+  },
+  "meta_ads_findings": {
+    "mamutex": {
+      "active_ads_count": "~25",
+      "fetched_at": "2026-05-13",
+      "creative_angles": [
+        {"angle": "🚀 Rychlá a jednoduchá montáž", "frequency": "5+ verzií", "first_launch": "2025-09-11", "hook_keywords": ["MAMUTEX+", "Garance doručení", "Náhradní díly skladem", "Regály unesou i mamuta"]},
+        {"angle": "Pneumatiky konečně na svém místě 🚗", "first_launch": "2026-04-11", "hook_keywords": ["chaos v garáži", "pneu storage", "garage angle"]},
+        {"angle": "Nosnost až 2 tuny 💪", "first_launch": "2026-01-20", "hook_keywords": ["stabilita", "spolehlivost"]},
+        {"angle": "Vyzkoušejte sílu regálů", "first_launch": "2026-03-24", "hook_keywords": ["product carousel s konkrétnymi modelmi (Zinkovaný Standard 875 kg)"]},
+        {"angle": "I náš mamut na něm stojí 🦣😄", "first_launch": "2026-04-16", "hook_keywords": ["humor", "2000 kg", "bezšroubový", "Česká značka", "Rychlé dodání"]},
+        {"angle": "Semínka tady, rukavice tam 🌱", "first_launch": "2026-05-12", "hook_keywords": ["jarná zahrada", "dřevěný regál borovice", "balkón komora"]},
+        {"angle": "🏎️ Ferrari mezi regály (STOW premium)", "first_launch": "2026-05-06", "hook_keywords": ["STOW", "14 let záruky", "Vyrobeno v EU", "Ocelová konstrukce", "Nastavitelná po 25 mm"]},
+        {"angle": "⛔ Špatný sklad brzdí byznys (B2B)", "first_launch": "2026-05-06", "hook_keywords": ["B2B sklad", "STOW", "odolnost"]},
+        {"angle": "📈 Firma roste, sklad se plní", "first_launch": "2026-05-06", "hook_keywords": ["modulární", "rozšíření", "scale-up B2B"]}
+      ],
+      "observations": [
+        "Žiadne explicitné percentuálne zľavy v Meta reklamách (homepage promo -38 % v Meta nevidieť)",
+        "Žiadne time-limited urgency (kódy, countdown)",
+        "Žiadny coupon push",
+        "STOW premium séria je nová (od mája 2026), 14 let záruky, EU výroba, ocelová konštrukcia",
+        "Humor angle 'I náš mamut na něm stojí' a 'Ferrari mezi regály' = silný differentiator",
+        "B2B angle (Špatný sklad brzdí byznys, Firma roste) priamo zacielená na scale-up customer"
+      ]
+    },
+    "bazaroveregaly": {
+      "active_ads_count": "~14",
+      "fetched_at": "2026-05-13",
+      "creative_angles": [
+        {"angle": "🔥 Výprodej bazarových regálů. Top ceny", "first_launch": "2026-03-09", "hook_keywords": ["Top ceny", "Rychlé dodání", "Ověřený stav", "product carousel"]},
+        {"angle": "S našimi regály zorganizujete prostory", "first_launch": "2026-02-09", "hook_keywords": ["stovky produktů skladem", "nejvýhodnější ceny", "ihned k odeslání"]},
+        {"angle": "Málo místa, hodně věcí? 🌀", "first_launch": "2026-02-10", "hook_keywords": ["problem-solution"]},
+        {"angle": "Už ti to padá na hlavu? 🤯", "first_launch": "2026-02-09", "hook_keywords": ["chaos angle", "kolokvialny ton"]},
+        {"angle": "Zaslouží si tvá kuchyň trochu organizace?", "first_launch": "2026-02-09", "hook_keywords": ["kuchyň targeting"]},
+        {"angle": "Konečně uspořádaná koupelna? 🙏", "first_launch": "2026-02-10", "hook_keywords": ["koupelna targeting"]},
+        {"angle": "Chaos v garáži? Ne s našimi regály!", "first_launch": "2026-02-09", "hook_keywords": ["garáž targeting"]}
+      ],
+      "observations": [
+        "SURPRISE: Žiadne explicitné -45 % až -84 % v Meta reklamách (na rozdiel od homepage)",
+        "Pattern room-by-room: kuchyň, koupelna, garáž (4-5 segmentov)",
+        "Funkčný pain-point ton: 'už ti to padá na hlavu', 'málo místa, hodně věcí'",
+        "Casual tykanie v copy",
+        "Generic 'top ceny' bez čísla, žiadny urgency",
+        "Slabá kreatívna diferenciácia, viac sklenených kópií rovnakého angle"
+      ]
+    },
+    "bauhaus": {
+      "active_ads_count": "~82",
+      "fetched_at": "2026-05-13",
+      "creative_angles": [
+        {"angle": "BAUHAUS. Když se to má podařit. 🏡", "frequency": "4+ verzií", "first_launch": "2026-02-23", "hook_keywords": ["brand line", "Navštivte náš e-shop"]},
+        {"angle": "Vše pro kutily i zahradní nadšence! 🌱🛠️", "first_launch": "2025-12-29", "hook_keywords": ["SPAX vrut produktové", "DIY targeting"]},
+        {"angle": "Fachmani i kutilové, rádi vám pomůžeme", "first_launch": "2026-02-23", "hook_keywords": ["service angle", "inclusive duality"]},
+        {"angle": "Kutil nebo fachman. Jsme tu pro všechny.", "first_launch": "2026-04-01", "hook_keywords": ["dual audience"]},
+        {"angle": "🙋‍♂️ Haló! 🫵 Něco jste u nás nechali!", "first_launch": "2026-02-19", "hook_keywords": ["cart retargeting", "remarketing"]}
+      ],
+      "observations": [
+        "Brand-driven slogan 'Když se to má podařit' dominuje. Žiadne explicitné regál promo.",
+        "Produktové reklamy s konkrétnymi SPAX vrut (skrutky, commodity), nie regály.",
+        "Kutil vs fachman duality positioning (DIY vs profi).",
+        "Cart abandonment remarketing aktívne ('Něco jste u nás nechali').",
+        "ŽIADNE regál-specific kreatívy. Bauhaus rovnako ako Hornbach nehrá v regál kategórii cez Meta."
+      ]
+    },
+    "trestles": {
+      "active_ads_count": "~22",
+      "fetched_at": "2026-05-13",
+      "creative_angles": [
+        {"angle": "🎁 Niceboy dárek ku každému regálu", "frequency": "8+ verzií", "first_launch": "2026-04-22", "hook_keywords": ["1 regál = 1 dárek", "sluchátka", "reproduktor Niceboy", "vybrané RR1 a RNC", "do vyprodání zásob"]},
+        {"angle": "PROFESIONÁLNÍ REGÁLY RR1 💪", "first_launch": "2026-02-25", "hook_keywords": ["kvalitní ocel", "bezšroubová", "vysoká nosnost", "prášková lakovanie", "Vyrobeno v ČR"]},
+        {"angle": "Doprava zdarma od 2 000 Kč 🚚", "first_launch": "2026-02-25", "hook_keywords": ["2000 Kč threshold", "agresívne znižovanie z 5000 Kč", "vše skladem", "montáž po celé ČR"]},
+        {"angle": "Regály RNC – nekonečné možnosti", "first_launch": "2026-02-25", "hook_keywords": ["nosnost 800 kg na polici", "300 variant", "modulárny", "10 let záruka"]},
+        {"angle": "Regály RH nosnost 350 kg", "first_launch": "2026-02-25", "hook_keywords": ["nová řada RH", "10 let záruka", "ideální dílna garáž sklad"]},
+        {"angle": "Montáž regálů bez šroubováku za pár minut", "first_launch": "2026-02-25", "hook_keywords": ["video demo archív", "bezšroubová", "10 let záruka"]},
+        {"angle": "🛠️ Je čas dokončit svou objednávku!", "first_launch": "2026-03-13", "hook_keywords": ["cart retargeting", "100 % česká kvalita", "každý týden nové slevy"]}
+      ],
+      "observations": [
+        "DOMINANTNÁ kampaň. Niceboy dárek za nákup regálu. 8+ verzií reklamy od 22.4.2026 do 12.5.2026.",
+        "1 regál = 1 dárek, 2 regály = 2 dárky scaling mechanika (boost AOV).",
+        "Doprava zdarma threshold sa zmenšuje z 5000 → 2000 Kč.",
+        "10 rokov záruka je opakovaný hook v ad text.",
+        "Made in CZ tlačený silne s vlajkou 🇨🇿.",
+        "Montáž zdarma po celej ČR je service differentiator nikto iný nemá.",
+        "B2B angle pre firmy + sklady + dílny."
+      ]
+    },
+    "obi": {
+      "active_ads_count": "~190 (väčšina OBI Polska)",
+      "fetched_at": "2026-05-13",
+      "creative_angles_cz": [
+        {"angle": "BOBŘÍ BONUSOVÉ TÝDNY", "first_launch": "2026-05-01", "hook_keywords": ["týdenné bonus promo", "produktové carousel"]},
+        {"angle": "Následující nabídky by tě mohly zajímat", "first_launch": "2026-02-27", "hook_keywords": ["product remarketing", "Voster dveře 2599 Kč, METRIX 1799 Kč"]},
+        {"angle": "Ať už se jedná o zahradu, balkon nebo interiér", "first_launch": "2026-02-19", "hook_keywords": ["category awareness"]}
+      ],
+      "creative_angles_pl": [
+        {"angle": "Promocje na trawniki -25%", "first_launch": "2026-05-05", "hook_keywords": ["polska wiosna promo", "Tylko do 19.05", "aplikacja heyOBI"]},
+        {"angle": "150 zł na kartę podarunkową za 1000 zł na drzwi", "first_launch": "2026-05-05", "hook_keywords": ["spend threshold", "gift card", "dvere produktové"]}
+      ],
+      "observations": [
+        "OBI Polska je veľmi agresívne s konkrétnymi % promo a deadlines. OBI CZ je oveľa konzervatívnejšie.",
+        "CZ trh má len BOBŘÍ BONUSOVÉ TÝDNY brand promo a cart remarketing.",
+        "Žiadne regál-specific kreatívy v CZ. Dveře, vrut SPAX a generic category awareness.",
+        "OBI CZ Meta strategy je remarketing + brand awareness, nie product push."
+      ]
+    },
+    "ceskeregaly": {
+      "active_ads_count": 0,
+      "fetched_at": "2026-05-13",
+      "observations": [
+        "ŽIADNE aktívne Meta reklamy pod brand-om ceskeregaly.cz.",
+        "Search vrátil iba 4 výsledky, z toho 2 sú Trestles, 1 chorvátska firma Bravarija Piljek, 1 osobný marketplace inzerát.",
+        "Potvrdená hypotéza. ČeskéRegály silný v organic SEO (top spot), slabý v paid Meta. Voľný priestor."
+      ]
+    },
+    "regaly_net": {
+      "active_ads_count": 0,
+      "fetched_at": "2026-05-13",
+      "observations": [
+        "Search 'regaly-net' vrátil iba spam romance novely (keyword 'regal' match na 'shelf' v copy).",
+        "Skutočná regaly-net.cz brand strana nemá aktívne Meta reklamy.",
+        "Confirmed gap. Regaly-NET má agresívnu homepage promo (1+1 ZDARMA, -39 %), ale Meta paid neexistuje."
+      ]
+    },
+    "hornbach": {
+      "active_ads_count": "~110",
+      "fetched_at": "2026-05-13",
+      "creative_angles": [
+        {"angle": "Půjčíme nářadí, techniku, přívěs", "frequency": "viaceré", "hook_keywords": ["půjčovňa", "tool rental", "služby"]},
+        {"angle": "U nás slevové kódy nečekejte, trvale nízké ceny", "first_launch": "2026-01-07", "hook_keywords": ["#trvalenizkeceny", "#YippieJaJaYippieYippieYeah", "ANTI-promo positioning"]},
+        {"angle": "Rezervuj doma, vyzvedni na prodejně", "first_launch": "2026-01-07", "hook_keywords": ["click and collect"]},
+        {"angle": "Smart Home control", "first_launch": "2026-01-07", "hook_keywords": ["IoT", "kategorialna content"]},
+        {"angle": "Prkno (creative campaign)", "first_launch": "2026-04-20", "hook_keywords": ["narratívny series", "humor", "inspirace"]},
+        {"angle": "Inspiruj se: gril, dlažba, kapradiny", "frequency": "viaceré", "hook_keywords": ["content inspiration", "sezónne témy"]}
+      ],
+      "observations": [
+        "ŽIADNE regál-specific reklamy v top výsledkoch",
+        "Anti-promo positioning: 'U nás slevové kódy nečekejte, trvale nízké ceny ale ano' = silný brand counter-positioning",
+        "Brand awareness + služby (půjčovňa, click and collect) > produktové promo",
+        "Sezónne kategórie (gril, kapradiny, dlažba) majú dedikované kreatívy",
+        "Veľká brand kampaň 'Prkno' s humor narratívom (3+ video varianty)",
+        "Hornbach nehrá v regál kategórii cez Meta, len cez Shopping. Pre Mamutex znamená že Meta priestor na regály nie je obsadený big-boxom."
+      ]
+    }
+  },
+  "data_sources": {
+    "homepages": "WebFetch live 2026-05-13",
+    "google_serp": "Chrome MCP, query regály on google.cz 2026-05-13",
+    "meta_ads_library_deep": "Chrome MCP get_page_text na facebook.com/ads/library 2026-05-13. 3 deep analýzy: Mamutex, Bazarovéregály, Hornbach.",
+    "meta_ads_library_pending": "Bauhaus, OBI, Trestles, Regaly-NET, ČeskéRegály, e-regaly, Profiregaly, Wexta - Chrome MCP timed out po 3 úspešných queries. Per-player deep linky v dashboarde pre manuálnu kontrolu."
+  }
+}

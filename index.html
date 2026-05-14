@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mamutex.cz Promo Intelligence — Dexfinity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Questrial&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #05024E;
+  --blue: #0065F7;
+  --teal: #16AB8B;
+  --orange: #ff7f00;
+  --bg: #F4F6FB;
+  --card: #FFFFFF;
+  --ink: #1A1F36;
+  --muted: #5C6478;
+  --line: #E4E8F1;
+  --soft-blue: #E7EEFE;
+  --soft-teal: #E2F5EF;
+  --soft-orange: #FFEFD9;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 15px;
+}
+h1, h2, h3, h4 { font-family: 'Questrial', sans-serif; font-weight: 400; color: var(--navy); }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* NAV */
+nav.topnav {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(5, 2, 78, 0.04);
+}
+.nav-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.nav-inner img.logo { height: 56px; width: auto; }
+.nav-meta {
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.nav-meta strong { color: var(--navy); }
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #0D0A6B 100%);
+  color: #fff;
+  padding: 64px 28px 56px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 320px;
+  height: 320px;
+  border: 1.5px solid rgba(22, 171, 139, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -120px;
+  left: 12%;
+  width: 240px;
+  height: 240px;
+  border: 1.5px solid rgba(0, 101, 247, 0.20);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+.hero .eyebrow {
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: var(--teal);
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+.hero h1 {
+  color: #fff;
+  font-size: 44px;
+  line-height: 1.15;
+  margin-bottom: 16px;
+  max-width: 900px;
+}
+.hero .lede {
+  font-size: 18px;
+  max-width: 760px;
+  opacity: 0.88;
+  margin-bottom: 28px;
+}
+.hero .meta {
+  font-size: 13px;
+  opacity: 0.7;
+  letter-spacing: 1px;
+}
+
+/* KPI STRIP */
+.kpi-strip {
+  max-width: 1320px;
+  margin: -32px auto 0;
+  padding: 0 28px;
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.kpi {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px 24px;
+  box-shadow: 0 6px 24px rgba(5, 2, 78, 0.08);
+  border-left: 4px solid var(--blue);
+}
+.kpi.teal { border-left-color: var(--teal); }
+.kpi.orange { border-left-color: var(--orange); }
+.kpi.navy { border-left-color: var(--navy); }
+.kpi .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 6px; }
+.kpi .value { font-family: 'Questrial', sans-serif; font-size: 32px; color: var(--navy); line-height: 1; }
+.kpi .desc { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+/* SECTION */
+section.block {
+  max-width: 1320px;
+  margin: 56px auto 0;
+  padding: 0 28px;
+}
+section.block h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+section.block .sub {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 24px;
+  max-width: 760px;
+}
+
+/* COMPARISON TABLE */
+.cmp-wrap { overflow-x: auto; border-radius: 14px; background: #fff; box-shadow: 0 4px 18px rgba(5, 2, 78, 0.06); }
+table.cmp {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+table.cmp th {
+  background: var(--navy);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 2px solid var(--blue);
+}
+table.cmp td {
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  font-size: 13.5px;
+}
+table.cmp tr:last-child td { border-bottom: none; }
+table.cmp tr.client { background: var(--soft-blue); }
+table.cmp tr.client td:first-child { border-left: 4px solid var(--blue); }
+table.cmp tr:hover:not(.client) { background: #FAFBFE; }
+.player-name { font-weight: 600; color: var(--navy); }
+.player-url { font-size: 11px; color: var(--muted); display: block; margin-top: 2px; }
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+.badge-client { background: var(--blue); color: #fff; }
+.badge-direct { background: var(--soft-orange); color: #b85b00; }
+.badge-bigbox { background: var(--soft-blue); color: var(--blue); }
+.badge-specialist { background: var(--soft-teal); color: var(--teal); }
+.badge-b2b { background: #F0E7FE; color: #6B36B8; }
+.badge-text-ad { background: #FFE7E7; color: #C13030; }
+
+.promo-cell { font-size: 13px; line-height: 1.5; }
+.promo-strength {
+  display: inline-block;
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-top: 6px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.ps-velmi_silny { background: var(--orange); color: #fff; }
+.ps-silny { background: var(--soft-orange); color: #b85b00; }
+.ps-stredny { background: var(--soft-blue); color: var(--blue); }
+.ps-slaby { background: #EEF0F5; color: var(--muted); }
+.ps-ziadny { background: #F5F5F5; color: #999; }
+.ps-neoverene { background: #FFF5E0; color: #aa8800; }
+
+.gads-tag {
+  display: inline-block;
+  font-size: 10px;
+  padding: 2px 6px;
+  margin: 2px 4px 2px 0;
+  border-radius: 3px;
+  background: var(--soft-blue);
+  color: var(--blue);
+  font-weight: 500;
+}
+.gads-tag.text { background: #FFE7E7; color: #C13030; }
+.gads-tag.organic { background: var(--soft-teal); color: var(--teal); }
+
+/* PLAYER CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 28px;
+}
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px 26px;
+  box-shadow: 0 4px 18px rgba(5, 2, 78, 0.06);
+  border-top: 4px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.card.client { border-top-color: var(--blue); }
+.card.direct-competitor { border-top-color: var(--orange); }
+.card.big-box-competitor { border-top-color: var(--blue); }
+.card.specialist-competitor { border-top-color: var(--teal); }
+.card.b2b-specialist { border-top-color: #6B36B8; }
+.card.text-ad-competitor { border-top-color: #C13030; }
+
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.card h3 { font-size: 20px; margin-bottom: 2px; }
+.card-head .url { font-size: 12px; color: var(--muted); }
+.card-section { padding-top: 12px; border-top: 1px solid var(--line); }
+.card-section .label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.card-section .value { font-size: 13.5px; }
+.card-section ul { padding-left: 18px; margin-top: 4px; font-size: 13px; }
+.card-section ul li { margin-bottom: 4px; }
+.card-section .hook {
+  background: var(--soft-blue);
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-style: italic;
+  color: var(--navy);
+  font-weight: 500;
+  font-size: 13.5px;
+}
+.card-section .promo-box {
+  background: var(--soft-orange);
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #6f3800;
+  border-left: 3px solid var(--orange);
+}
+.card-section .promo-box.weak {
+  background: #EEF0F5;
+  color: var(--muted);
+  border-left-color: var(--muted);
+}
+.card-section .promo-box.none {
+  background: #F5F5F5;
+  color: #999;
+  border-left-color: #BBB;
+}
+.card-section .cta { font-weight: 500; color: var(--blue); }
+.btn-meta {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  background: var(--soft-blue);
+  color: var(--blue);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+.btn-meta:hover { background: var(--blue); color: #fff; text-decoration: none; }
+
+/* GAP ANALYSIS */
+.gap-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin-top: 24px;
+}
+.gap-col {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px 26px;
+  box-shadow: 0 4px 18px rgba(5, 2, 78, 0.06);
+}
+.gap-col h3 { font-size: 17px; margin-bottom: 14px; }
+.gap-col.weakness { border-top: 4px solid var(--orange); }
+.gap-col.strength { border-top: 4px solid var(--teal); }
+.gap-col.paid { border-top: 4px solid var(--navy); }
+.gap-col ul { padding-left: 18px; font-size: 13.5px; }
+.gap-col ul li { margin-bottom: 8px; line-height: 1.5; }
+
+/* RECOMMENDATIONS */
+.recs { display: flex; flex-direction: column; gap: 18px; margin-top: 24px; }
+.rec {
+  background: #fff;
+  border-radius: 14px;
+  padding: 26px 30px;
+  box-shadow: 0 4px 18px rgba(5, 2, 78, 0.06);
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 22px;
+  border-left: 4px solid var(--blue);
+}
+.rec-num {
+  background: var(--navy);
+  color: var(--teal);
+  font-family: 'Questrial', sans-serif;
+  font-size: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rec h3 { font-size: 19px; margin-bottom: 10px; color: var(--navy); }
+.rec-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.rec-meta .item .label {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.rec-meta .item .v { font-size: 13.5px; color: var(--ink); line-height: 1.45; }
+
+/* FOOTER */
+footer {
+  margin-top: 80px;
+  background: var(--navy);
+  color: #fff;
+  padding: 56px 28px 32px;
+  position: relative;
+  overflow: hidden;
+}
+footer::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  border: 1.5px solid rgba(22, 171, 139, 0.16);
+  border-radius: 50%;
+}
+.footer-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 32px;
+  position: relative;
+  z-index: 2;
+}
+footer img.logo-dark { height: 72px; width: auto; opacity: 0.95; margin-bottom: 16px; }
+footer .col h4 { color: #fff; font-size: 14px; margin-bottom: 12px; letter-spacing: 1px; text-transform: uppercase; font-family: 'Poppins', sans-serif; font-weight: 600; }
+footer p, footer a { color: rgba(255,255,255,0.78); font-size: 13.5px; line-height: 1.7; }
+footer a:hover { color: #fff; }
+footer .tagline {
+  font-family: 'Questrial', sans-serif;
+  font-size: 18px;
+  color: var(--blue);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-top: 14px;
+}
+.footer-bottom {
+  max-width: 1320px;
+  margin: 32px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.10);
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 980px) {
+  .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+  .cards { grid-template-columns: 1fr; }
+  .gap-grid { grid-template-columns: 1fr; }
+  .rec-meta { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 32px; }
+}
+@media (max-width: 560px) {
+  .kpi-strip { grid-template-columns: 1fr; }
+  .nav-inner { flex-direction: column; align-items: flex-start; }
+  .hero { padding: 40px 22px; }
+  .hero h1 { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="nav-inner">
+    <img class="logo" src="https://www.dexfinity.com/wp-content/uploads/2021/03/Logo-Small-Light-Landscape@2x.png" alt="Dexfinity">
+    <div class="nav-meta">
+      <span><strong>Klient:</strong> Mamutex.cz</span>
+      <span><strong>Kategória:</strong> Regály, úložné systémy</span>
+      <span><strong>Aktualizované:</strong> 13. 5. 2026</span>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Promo Intelligence Dashboard</div>
+    <h1>Kto čo tlačí v reklame pre kategóriu regály a úložné systémy v Česku</h1>
+    <p class="lede">Mamutex.cz vs 10 priamych a nepriamych konkurentov. Aktuálne akcie z homepages, Google Shopping a text ads zo SERP, plus Meta Ads Library deep linky na manuálnu kontrolu. Cieľ. nájsť medzery a navrhnúť akciu ktorá zaberie.</p>
+    <div class="meta">Zdroje. Homepage scrape (WebFetch), Google.cz SERP pre dotaz „regály" (Chrome), Meta Ads Library (linky)</div>
+  </div>
+</section>
+
+<div class="kpi-strip">
+  <div class="kpi navy">
+    <div class="label">Sledovaní hráči</div>
+    <div class="value">11</div>
+    <div class="desc">Klient + 10 konkurentov</div>
+  </div>
+  <div class="kpi orange">
+    <div class="label">Live akcia s % zľavou</div>
+    <div class="value">6 / 11</div>
+    <div class="desc">Bazarovéregály, Trestles, Regaly-NET, Mamutex, Hornbach, Wexta</div>
+  </div>
+  <div class="kpi teal">
+    <div class="label">Google Shopping bidderov</div>
+    <div class="value">7</div>
+    <div class="desc">Sponzorované produkty na regály query</div>
+  </div>
+  <div class="kpi">
+    <div class="label">Text ad bidderov</div>
+    <div class="value">3</div>
+    <div class="desc">Profiregaly, Wexta, vypredaj-regalov.sk (Mamutex chýba)</div>
+  </div>
+</div>
+
+<div class="kpi-strip" style="margin-top:16px;">
+  <div class="kpi" style="border-left-color: #4267B2;">
+    <div class="label">Hráči s aktívnymi Meta reklamami</div>
+    <div class="value">6 / 8</div>
+    <div class="desc">Mamutex, Bazarov., Hornbach, Bauhaus, Trestles, OBI. ČR a R-NET majú 0.</div>
+  </div>
+  <div class="kpi" style="border-left-color: #4267B2;">
+    <div class="label">Reklamy s regál-specific obsahom</div>
+    <div class="value">3 / 6</div>
+    <div class="desc">Mamutex, Bazarovéregály, Trestles. Big-boxy regál v Meta netlačia.</div>
+  </div>
+  <div class="kpi orange">
+    <div class="label">Najsilnejšia kampaň konkurencie</div>
+    <div class="value">Trestles</div>
+    <div class="desc">Niceboy dárek pre každý regál, 8+ verzií od 22. 4. 2026. Scaling mechanika.</div>
+  </div>
+  <div class="kpi orange">
+    <div class="label">Mamutex % zľava v Meta</div>
+    <div class="value">0</div>
+    <div class="desc">Žiadna explicitná zľava ani urgency v Meta reklamách</div>
+  </div>
+</div>
+
+<section class="block" id="comparison">
+  <h2>1. Komparačná tabuľka 11 hráčov</h2>
+  <p class="sub">Hero hook, aktuálna akcia, Google Ads stav a sila promo signálu pre každého hráča. Mamutex je modrá highlightovaná riadok.</p>
+
+  <div class="cmp-wrap">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th style="min-width:180px;">Hráč</th>
+          <th>Rola</th>
+          <th style="min-width:220px;">Hero hook</th>
+          <th style="min-width:260px;">Aktuálna akcia (homepage)</th>
+          <th>Sila promo</th>
+          <th>Google Ads</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="client">
+          <td>
+            <div class="player-name">Mamutex.cz</div>
+            <a class="player-url" href="https://www.mamutex.cz" target="_blank">mamutex.cz</a>
+          </td>
+          <td><span class="badge badge-client">Klient</span></td>
+          <td>Síla v organizaci. Pořádek není náhoda.</td>
+          <td class="promo-cell">Akce výprodej KLASIK, 11 až 38 % na vybrané kovové regály</td>
+          <td><span class="promo-strength ps-stredny">Stredný</span></td>
+          <td><span class="gads-tag">Shopping cez Mangolio</span><br><small style="color:var(--muted);">Žiadny vlastný text ad</small></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">Bazarovéregály.cz</div>
+            <a class="player-url" href="https://www.bazaroveregaly.cz" target="_blank">bazaroveregaly.cz</a>
+          </td>
+          <td><span class="badge badge-direct">Priamy</span></td>
+          <td>Kvalitní nové regály za bazarové ceny</td>
+          <td class="promo-cell">JARNÍ VÝPRODEJ, zľavy 45 až 84 %. Akčné balíčky 2x, 5x, 10x, 20x ks. Likvidácia skladu sekcia.</td>
+          <td><span class="promo-strength ps-velmi_silny">Veľmi silný</span></td>
+          <td><span class="gads-tag">Shopping (Mangolio)</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">Trestles-shop.cz</div>
+            <a class="player-url" href="https://www.trestles-shop.cz" target="_blank">trestles-shop.cz</a>
+          </td>
+          <td><span class="badge badge-specialist">Špecialista</span></td>
+          <td>Česká výroba 30+ rokov. RNDU-KUI SUPER HIT od 499 Kč.</td>
+          <td class="promo-cell">Kód JARO10 dnes do polnoci -10 %. Profi regály -20 až -60 %. NICEBOY darček ku profi.</td>
+          <td><span class="promo-strength ps-velmi_silny">Veľmi silný</span></td>
+          <td><span class="gads-tag">Shopping (.sk feed)</span><span class="gads-tag text">Text ad</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">Regaly-NET.cz</div>
+            <a class="player-url" href="https://www.regaly-net.cz" target="_blank">regaly-net.cz</a>
+          </td>
+          <td><span class="badge badge-specialist">Špecialista</span></td>
+          <td>Vyrábame v Česku. Tvoríme regály na mieru. Do 5 dní u vás.</td>
+          <td class="promo-cell">Dopravné nad 4 000 Kč zdarma. Lehký regál -36 %, lakovaný -39 %. AKČNÝ BALÍČEK 1+1 ZDARMA.</td>
+          <td><span class="promo-strength ps-silny">Silný</span></td>
+          <td><span class="gads-tag">Shopping</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">Hornbach.cz</div>
+            <a class="player-url" href="https://www.hornbach.cz" target="_blank">hornbach.cz</a>
+          </td>
+          <td><span class="badge badge-bigbox">Big-box</span></td>
+          <td>Kovové regály pre váš projekt v e-shope HORNBACH</td>
+          <td class="promo-cell">Kovové regály Kovona s dopravou zdarma. Doprava zdarma od 1 500 Kč.</td>
+          <td><span class="promo-strength ps-stredny">Stredný</span></td>
+          <td><span class="gads-tag">Shopping</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">Bauhaus.cz</div>
+            <a class="player-url" href="https://www.bauhaus.cz" target="_blank">bauhaus.cz</a>
+          </td>
+          <td><span class="badge badge-bigbox">Big-box</span></td>
+          <td>Sezónne témy (dažďová voda, pergoly, gril). Regály v menu, nie v hero.</td>
+          <td class="promo-cell">Bez konkrétnej regál akcie na homepage. Regalux Standard 4 police 599 Kč, Mega XXL 6 990 Kč.</td>
+          <td><span class="promo-strength ps-slaby">Slabý</span></td>
+          <td><span class="gads-tag">Shopping</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">OBI.cz</div>
+            <a class="player-url" href="https://www.obi.cz" target="_blank">obi.cz</a>
+          </td>
+          <td><span class="badge badge-bigbox">Big-box</span></td>
+          <td>Anti-bot blokoval WebFetch. SERP brand chip viditeľný.</td>
+          <td class="promo-cell">AR Shelving Kovový regál RIVET antracitový 949 Kč v Shopping listing.</td>
+          <td><span class="promo-strength ps-neoverene">Na overenie</span></td>
+          <td><span class="gads-tag">Shopping</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">ČeskéRegály.cz</div>
+            <a class="player-url" href="https://www.ceskeregaly.cz" target="_blank">ceskeregaly.cz</a>
+          </td>
+          <td><span class="badge badge-specialist">Špecialista</span></td>
+          <td>Biedrax kovové regály. 12 000+ kombinácií. Konfigurátor.</td>
+          <td class="promo-cell">Doprava zdarma na vybrané modely. Žiadny percentuálny hook.</td>
+          <td><span class="promo-strength ps-slaby">Slabý</span></td>
+          <td><span class="gads-tag organic">Top organic</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">E-regaly.cz (VARIMO)</div>
+            <a class="player-url" href="https://e-regaly.cz" target="_blank">e-regaly.cz</a>
+          </td>
+          <td><span class="badge badge-b2b">B2B leadgen</span></td>
+          <td>Český výrobca regálových systémov. Zaměření a montáž zdarma.</td>
+          <td class="promo-cell">Žiadna B2C akcia. Ceny od 2 217 Kč. Service-based.</td>
+          <td><span class="promo-strength ps-ziadny">Žiadny</span></td>
+          <td><span class="gads-tag organic">Organic</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">Profiregaly.cz</div>
+            <a class="player-url" href="https://www.profiregaly.cz" target="_blank">profiregaly.cz</a>
+          </td>
+          <td><span class="badge badge-text-ad">Text-ad rival</span></td>
+          <td>Levné skladové regály. Regály na mieru, konfigurátor.</td>
+          <td class="promo-cell">Hook „levné" + konfigurátor. Konkrétny percentuálny hook nezistený.</td>
+          <td><span class="promo-strength ps-neoverene">Na overenie</span></td>
+          <td><span class="gads-tag text">Text ad #1 pozícia</span></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="player-name">Wexta.cz</div>
+            <a class="player-url" href="https://www.wexta.cz" target="_blank">wexta.cz</a>
+          </td>
+          <td><span class="badge badge-text-ad">Text-ad rival</span></td>
+          <td>Kovové regály online. Široký výber rozmerov.</td>
+          <td class="promo-cell">Sleva 10 % na regály (ad extension). Sitelinks na sklep, garáž, policové, systémy.</td>
+          <td><span class="promo-strength ps-stredny">Stredný</span></td>
+          <td><span class="gads-tag text">Text ad s -10 % extension</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block" id="cards">
+  <h2>2. Detail karty hráčov (homepage, akcia, Google Ads, Meta link)</h2>
+  <p class="sub">Pre každého hráča hero hook, akcia, top USP, kategórie, CTA a deep link do Meta Ads Library. Kliknutím na FB link otvoríš jeho aktívne reklamy v Knižnici reklám Mety.</p>
+
+  <div class="cards">
+
+    <div class="card client">
+      <div class="card-head">
+        <div>
+          <h3>Mamutex.cz</h3>
+          <div class="url">mamutex.cz</div>
+        </div>
+        <span class="badge badge-client">Klient</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Síla v organizaci. Pořádek není náhoda.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box">Akce výprodej KLASIK, 11 až 38 % na vybrané kovové regály <span class="promo-strength ps-stredny" style="margin-left:6px;">Stredný</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Záruka 7 rokov, 10 rokov pre MAMUTEX+ členov</li>
+          <li>Garance nepoškozeného doručení s výmenou</li>
+          <li>Náhradné diely skladom dlhé roky (unikát)</li>
+          <li>MAMUTEX+ vernostný program</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Shopping cez Mangolio price feed (3 zo 7 top pozícií na SERP). Žiadny vlastný text ad.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=mamutex&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library (Mamutex, CZ)</a>
+      </div>
+    </div>
+
+    <div class="card direct-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Bazarovéregály.cz</h3>
+          <div class="url">bazaroveregaly.cz</div>
+        </div>
+        <span class="badge badge-direct">Priamy</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Kvalitní nové regály za bazarové ceny</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box">JARNÍ VÝPRODEJ. Zľavy 45 % až 84 %. Akčné balíčky 2x, 5x, 10x, 20x ks. Likvidácia skladu. <span class="promo-strength ps-velmi_silny" style="margin-left:6px;">Veľmi silný</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Nové regály za „bazarové" ceny (cenový anchor)</li>
+          <li>Akčné balíčky pre B2B aj scale buyers</li>
+          <li>Vysoká nosnosť 875 až 1 600 kg</li>
+          <li>Paletový predaj za veľkoobchodné ceny</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Shopping (Mangolio + vlastný feed), dual CZ+SK jazyk. Balíček 5x regál 99,60 EUR.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=bazarov%C3%A9%20reg%C3%A1ly&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card specialist-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Trestles-shop.cz</h3>
+          <div class="url">trestles-shop.cz</div>
+        </div>
+        <span class="badge badge-specialist">Špecialista</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Česká výroba 30+ rokov. RNDU-KUI SUPER HIT od 499 Kč.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box">Kód JARO10 dnes do polnoci -10 % na nezľavnené. Profi regály -20 až -60 %. Bezplatný NICEBOY ku profi. <span class="promo-strength ps-velmi_silny" style="margin-left:6px;">Veľmi silný</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Česká výroba 30+ rokov, 2 továrne</li>
+          <li>4 000+ produktov, bezšroubové systémy</li>
+          <li>10 rokov záruka na vybrané</li>
+          <li>Reference Tatra, ČEZ, MNG (B2B trust)</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Shopping (.sk feed bidduje na CZ SERP) + text ad. Aktívna time-limited promo mechanika.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=trestles&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card specialist-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Regaly-NET.cz</h3>
+          <div class="url">regaly-net.cz</div>
+        </div>
+        <span class="badge badge-specialist">Špecialista</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Vyrábame v Česku. Tvoríme regály na mieru. Do 5 dní u vás.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box">Dopravné nad 4 000 Kč zdarma. Lehký regál -36 % (1 160 → 738 Kč). AKČNÝ BALÍČEK 1+1 ZDARMA za 1 430 Kč. <span class="promo-strength ps-silny" style="margin-left:6px;">Silný</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Česká výroba, regály na mieru</li>
+          <li>Garancia 5 dní doručenia</li>
+          <li>Dve fyzické vzorkovne</li>
+          <li>1+1 ZDARMA balíček mechanika</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Shopping ad s viditeľným „1+1 ZDARMA" titulkom v listingu.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=regaly-net&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card big-box-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Hornbach.cz</h3>
+          <div class="url">hornbach.cz</div>
+        </div>
+        <span class="badge badge-bigbox">Big-box</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Kovové regály pre váš projekt v e-shope HORNBACH</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box">Kovové regály Kovona s dopravou zdarma. Doprava zdarma od 1 500 Kč na celý sortiment. <span class="promo-strength ps-stredny" style="margin-left:6px;">Stredný</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>183 regálových produktov v kategórii</li>
+          <li>Nosnosť 320 až 2 400 kg</li>
+          <li>Záruka trvale nízkych cien</li>
+          <li>30+ rokov na trhu</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Stabilná Shopping presence cez vlastný feed. Viaceré modely v top SERP.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=hornbach%20cz&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card big-box-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Bauhaus.cz</h3>
+          <div class="url">bauhaus.cz</div>
+        </div>
+        <span class="badge badge-bigbox">Big-box</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Sezónne témy (dažďová voda, pergoly, gril). Regály len v menu.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box weak">Bez konkrétnej regál akcie na homepage. Regalux Standard 4 police 599 Kč, Mega XXL 6 990 Kč v Shopping. <span class="promo-strength ps-slaby" style="margin-left:6px;">Slabý</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Půjčovna nářadí</li>
+          <li>Montážní servis</li>
+          <li>Bezplatná půjčovna přívěsov</li>
+          <li>Heureka ověřeno</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Shopping cez vlastný feed. Regál nie je sezónna priorita.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=bauhaus%20cz&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card big-box-competitor">
+      <div class="card-head">
+        <div>
+          <h3>OBI.cz</h3>
+          <div class="url">obi.cz</div>
+        </div>
+        <span class="badge badge-bigbox">Big-box</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Nezistené (anti-bot blokoval scrape). Treba overiť manuálne.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box weak">AR Shelving Kovový regál RIVET antracitový 949 Kč v Shopping listing. Hero promo nezistené. <span class="promo-strength ps-neoverene" style="margin-left:6px;">Na overenie</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Hobby market sieť s kamennými predajňami</li>
+          <li>Online + rezervácia v predajni</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Konzervatívna Shopping presence. OBI brand chip viditeľný v SERP.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=obi%20cz&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card specialist-competitor">
+      <div class="card-head">
+        <div>
+          <h3>ČeskéRegály.cz</h3>
+          <div class="url">ceskeregaly.cz</div>
+        </div>
+        <span class="badge badge-specialist">Špecialista</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Biedrax kovové regály. 12 000+ kombinácií. Konfigurátor.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box weak">Doprava zdarma na vybrané modely. Žiadny percentuálny hook. <span class="promo-strength ps-slaby" style="margin-left:6px;">Slabý</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>12 000+ kombinácií regálov</li>
+          <li>Nosnosť až 400 kg na policu</li>
+          <li>Bezšroubová montáž</li>
+          <li>Online konfigurátor</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Top organic pozícia. Nebidujú aktívne. Voľný priestor pre Mamutex SoV growth.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=ceskeregaly&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card b2b-specialist">
+      <div class="card-head">
+        <div>
+          <h3>E-regaly.cz (VARIMO)</h3>
+          <div class="url">e-regaly.cz</div>
+        </div>
+        <span class="badge badge-b2b">B2B leadgen</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Český výrobca regálových systémov. Zaměření a montáž zdarma.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box none">B2B model. Žiadna B2C akcia. Service-based pricing od 2 217 Kč. <span class="promo-strength ps-ziadny" style="margin-left:6px;">Žiadny</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Vlastná výroba ČR 15+ rokov</li>
+          <li>Riešenia na kľúč zaměření 2D návrh montáž</li>
+          <li>5 000+ B2B zákazníkov</li>
+          <li>Český výrobek 2021 a 2025 ocenenie</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Lead-gen organic, nebidujú na B2C keyword.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=e-regaly%20varimo&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card text-ad-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Profiregaly.cz</h3>
+          <div class="url">profiregaly.cz</div>
+        </div>
+        <span class="badge badge-text-ad">Text-ad rival</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Levné skladové regály. Regály na mieru, konfigurátor.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box weak">Hook „levné" a konfigurátor. Konkrétny percentuálny hook v ade nezistený. <span class="promo-strength ps-neoverene" style="margin-left:6px;">Na overenie</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Konfigurátor regálov online</li>
+          <li>Súkromné aj priemyselné použitie</li>
+          <li>Vyše 10 tisíc návštev mesačne (Google údaj)</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Top text ad pozícia na regály query. Zachytávajú lower-funnel intent.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=profiregaly&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card text-ad-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Wexta.cz</h3>
+          <div class="url">wexta.cz</div>
+        </div>
+        <span class="badge badge-text-ad">Text-ad rival</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Hero hook</div>
+        <div class="hook">Kovové regály online. Široký výber rozmerov.</div>
+      </div>
+      <div class="card-section">
+        <div class="label">Aktuálna akcia</div>
+        <div class="promo-box">Sleva 10 % na regály (ad extension). Sitelinks na sklep, garáž, policové. <span class="promo-strength ps-stredny" style="margin-left:6px;">Stredný</span></div>
+      </div>
+      <div class="card-section">
+        <div class="label">Top USP</div>
+        <ul>
+          <li>Široký výber rozmerov</li>
+          <li>Trvalý -10 % hook v ad extension</li>
+          <li>Sitelinks na use-case rozdelenie</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Google Ads stav</div>
+        <div class="value">Text ad s -10 % extension. Mamutex tu chýba.</div>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=wexta&search_type=keyword_unordered" target="_blank">Pozri Meta Ads Library</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="block" id="meta-ads">
+  <h2>3. Meta Ads kreatívna analýza (8 brandov)</h2>
+  <p class="sub">Aktívne reklamy v Knižnici reklám Mety. Sledovali sme Mamutex (klient) + 5 priamych a big-box konkurentov (Bazarov., Hornbach, Bauhaus, Trestles, OBI) + 2 hráčov bez Meta presence (ČR, R-NET). Profiregaly a Wexta zostali na manuálnu kontrolu (Chrome MCP timeout).</p>
+
+  <div class="cards">
+    <div class="card client">
+      <div class="card-head">
+        <div>
+          <h3>Mamutex.cz — ~25 aktívnych reklám</h3>
+          <div class="url">9 kreatívnych angles, fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-client">Klient</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Top kreatívne angles</div>
+        <ul>
+          <li><strong>🚀 Rychlá a jednoduchá montáž regálů</strong> (5+ verzií od 11. 9. 2025). Hook MAMUTEX+, Garance, Náhradní díly skladem, „Regály unesou i mamuta".</li>
+          <li><strong>I náš mamut na něm stojí 🦣😄</strong> (16. 4. 2026). Humor + 2 000 kg + bezšroubový + Česká značka. Najsilnejší differentiator.</li>
+          <li><strong>🏎️ Ferrari mezi regály</strong> (6. 5. 2026). STOW premium séria. 14 let záruky, EU výroba, ocelová konštrukcia, nastavenie po 25 mm. Nová prémia.</li>
+          <li><strong>⛔ Špatný sklad brzdí byznys / 📈 Firma roste</strong> (6. 5. 2026). B2B scale-up angle s STOW.</li>
+          <li><strong>Pneumatiky konečně na svém místě 🚗</strong> (11. 4. 2026). Garage / auto use case.</li>
+          <li><strong>Vyzkoušejte sílu regálů</strong> (24. 3. 2026). Product carousel s konkrétnym modelom (Zinkovaný Standard 875 kg).</li>
+          <li><strong>Semínka tady, rukavice tam 🌱</strong> (12. 5. 2026). Jarná zahrada, dřevěný regál.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li>Žiadne explicitné percentuálne zľavy v Meta (homepage promo -38 % nevidieť).</li>
+          <li>Žiadne time-limited urgency. Žiadny kód, žiadny countdown.</li>
+          <li>STOW premium séria je nová a zaujímavá. 14 let záruky je silný hook.</li>
+          <li>Humor (mamut, Ferrari) je top differentiator vs konkurencia.</li>
+          <li>B2B angle priamo zacielená na scale-up customer.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=mamutex&search_type=keyword_unordered" target="_blank">Otvor Mamutex v Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card direct-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Bazarovéregály.cz — ~14 aktívnych reklám</h3>
+          <div class="url">7 angles, room-by-room pattern, fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-direct">Priamy</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Top kreatívne angles</div>
+        <ul>
+          <li><strong>🔥 Výprodej bazarových regálů. Top ceny</strong> (9. 3. 2026). Product carousel s konkrétnymi modelmi (Regál 160x80x40 zinkovaný 4-policový, 700 kg).</li>
+          <li><strong>S našimi regály zorganizujete prostory 👌🏠</strong> (9. 2. 2026). Stovky produktů skladem, nejvýhodnější ceny, ihned k odeslání.</li>
+          <li><strong>Už ti to padá na hlavu? 🤯</strong> (9. 2. 2026). Chaos angle, casual tykanie.</li>
+          <li><strong>Málo místa, hodně věcí? 🌀</strong> (10. 2. 2026). Problem-solution.</li>
+          <li><strong>Zaslouží si tvá kuchyň trochu organizace?</strong> (9. 2. 2026). Kuchyň targeting.</li>
+          <li><strong>Konečně uspořádaná koupelna? 🙏</strong> (10. 2. 2026). Koupelna targeting.</li>
+          <li><strong>Chaos v garáži? Ne s našimi regály! 🚗🔩</strong> (9. 2. 2026). Garáž targeting.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li><strong>SURPRISE.</strong> Žiadne explicitné -45 % až -84 % v Meta (homepage to má, Meta nie). Discount strategy nie je harmonizovaná naprieč kanálmi.</li>
+          <li>Pattern room-by-room (kuchyň, koupelna, garáž, kuchyň) je systematický.</li>
+          <li>Funkčný pain-point ton: „už ti to padá na hlavu", „málo místa, hodně věcí". Casual tykanie.</li>
+          <li>Generic „top ceny" bez čísla, žiadny urgency mechanizmus.</li>
+          <li>Slabá kreatívna diferenciácia, viacero kópií rovnakého angle.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=bazarov%C3%A9%20reg%C3%A1ly&search_type=keyword_unordered" target="_blank">Otvor Bazarovéregály v Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card big-box-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Hornbach.cz — ~110 aktívnych reklám</h3>
+          <div class="url">Brand & služby, žiadne regál promo, fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-bigbox">Big-box</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Top kreatívne angles</div>
+        <ul>
+          <li><strong>U nás slevové kódy nečekejte, trvale nízké ceny ale ano.</strong> (7. 1. 2026). #trvalenizkeceny ANTI-promo positioning. Silný brand counter.</li>
+          <li><strong>Půjčíme nářadí, techniku, přívěs.</strong> Tool rental ako differentiator. Click and collect tiež silný angle.</li>
+          <li><strong>Smart Home na dovolené.</strong> Kategorialna IoT content, nezvaný host nepřekvapí.</li>
+          <li><strong>„Prkno" kreatívna kampaň</strong> (20. 4. 2026, 3+ video varianty). Narratívny series s humor, inspirace „někdy z něj vyroste nový koutek pro kytičky".</li>
+          <li><strong>Sezónne inspirácie.</strong> Gril, kapradiny, dlažba, klikni a inspiruj se.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li><strong>Žiadne regál-specific reklamy v top výsledkoch.</strong> Hornbach nehrá v regál kategórii cez Meta.</li>
+          <li><strong>Anti-promo positioning</strong> „U nás slevové kódy nečekejte" je silný brand counter, ktorý žiadny konkurent v regále nemá.</li>
+          <li>Brand awareness plus služby (půjčovňa, click and collect) prevažujú nad produktovým promo.</li>
+          <li><strong>Implikácia pre Mamutex.</strong> Meta priestor na regál kategóriu nie je obsadený big-boxom. Mamutex môže ovládnuť SoV v Meta na regál keywords.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=hornbach&search_type=keyword_unordered" target="_blank">Otvor Hornbach v Meta Ads Library</a>
+      </div>
+    </div>
+  </div>
+
+    <div class="card specialist-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Trestles-shop.cz — ~22 aktívnych reklám</h3>
+          <div class="url">7 angles, dominantná Niceboy gift kampaň, fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-specialist">Špecialista</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Top kreatívne angles</div>
+        <ul>
+          <li><strong>🎁 Niceboy sluchátka alebo reproduktor ku každému regálu</strong> (8+ verzií od 22. 4. 2026 do 12. 5. 2026). „1 regál = 1 dárek, 2 regály = 2 dárky." Scaling mechanika boostuje AOV. Akcia platí do vyprodania zásob, vybrané RR1 a RNC.</li>
+          <li><strong>PROFESIONÁLNÍ REGÁLY RR1 💪</strong> (25. 2. 2026). Kvalitní ocel, bezšroubová montáž, prášková lakovanie, vyrobeno v ČR.</li>
+          <li><strong>Doprava zdarma od 2 000 Kč 🚚</strong>. Threshold sa zmenšil z 5 000 → 2 000 Kč. Agresívne nasávanie nižšieho AOV segmentu.</li>
+          <li><strong>Regály RNC nekonečné možnosti</strong>. Nosnosť 800 kg na polici, 300 variant, modulárny systém.</li>
+          <li><strong>Nová řada RH s nosnostou 350 kg</strong>. Záruka 10 let opakovaný hook.</li>
+          <li><strong>Montáž bez šroubováku za pár minut</strong>. Video demo archív, service angle.</li>
+          <li><strong>🛠️ Je čas dokončit svou objednávku!</strong> Cart retargeting s každý týden nové slevy.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li><strong>Niceboy gift mechanika je dominantná kampaň.</strong> 8+ verzií reklamy za 3 týždne. Funguje, lebo Trestles ju opakuje.</li>
+          <li><strong>1 regál = 1 dárek scaling</strong> priamo motivuje viac kusov v košíku.</li>
+          <li>Made in CZ tlačený silne s vlajkou 🇨🇿 a 10 rokov záruka.</li>
+          <li>Montáž zdarma po celej ČR je service differentiator ktorý nikto iný nemá.</li>
+          <li>B2B angle pre firmy + sklady + dílny silnejšie než Mamutex.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=trestles&search_type=keyword_unordered" target="_blank">Otvor Trestles v Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card big-box-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Bauhaus.cz — ~82 aktívnych reklám</h3>
+          <div class="url">5 angles, žiadne regál promo, fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-bigbox">Big-box</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Top kreatívne angles</div>
+        <ul>
+          <li><strong>BAUHAUS. Když se to má podařit. 🏡</strong> (4+ verzií od 23. 2. 2026). Brand slogan, generický CTA „Navštivte náš e-shop".</li>
+          <li><strong>Vše pro kutily i zahradní nadšence 🌱🛠️</strong> (29. 12. 2025). Produktové reklamy s konkrétnymi SPAX vrut (skrutky, commodity), DIY targeting.</li>
+          <li><strong>Fachmani i kutilové, rádi vám pomůžeme</strong>. Service angle, inclusive duality DIY vs profi.</li>
+          <li><strong>Kutil nebo fachman. Jsme tu pro všechny.</strong> Dual audience positioning.</li>
+          <li><strong>🙋‍♂️ Haló! 🫵 Něco jste u nás nechali!</strong> Cart retargeting remarketing.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li><strong>Brand-driven slogan dominuje</strong> nad produktovými reklamami.</li>
+          <li>Produktové sú SPAX vrut (commodity skrutky), nie regály.</li>
+          <li>Kutil vs fachman duality je hlavné positioning Bauhaus brand.</li>
+          <li><strong>ŽIADNE regál-specific kreatívy v Bauhaus Meta.</strong> Rovnako ako Hornbach.</li>
+          <li>Cart abandonment remarketing pre nákupy v progrese.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=bauhaus&search_type=keyword_unordered" target="_blank">Otvor Bauhaus v Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card big-box-competitor">
+      <div class="card-head">
+        <div>
+          <h3>OBI.cz — ~190 reklám (väčšina OBI Polska)</h3>
+          <div class="url">3 CZ angles + 2 PL angles, fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-bigbox">Big-box</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Top CZ kreatívne angles</div>
+        <ul>
+          <li><strong>BOBŘÍ BONUSOVÉ TÝDNY</strong> (1. 5. 2026). Týždenné bonus promo s produktovým carouselom.</li>
+          <li><strong>Následující nabídky by tě mohly zajímat</strong> (27. 2. 2026). Product remarketing s Voster dveře 2 599 Kč, METRIX 1 799 Kč.</li>
+          <li><strong>Ať už zahrada, balkon nebo interiér</strong>. Generic category awareness.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">OBI Polska kontrast</div>
+        <ul>
+          <li><strong>Promocje na trawniki -25%</strong> tylko do 19. 5. Polska má konkrétne % promo s deadlines.</li>
+          <li><strong>150 zł na kartę podarunkową</strong> za 1 000 zł na dvere. Spend threshold promo.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li><strong>OBI Polska je veľmi agresívna</strong> s % zľavami a deadlines. OBI CZ je oveľa konzervatívnejšia.</li>
+          <li>CZ trh má len BOBŘÍ BONUSOVÉ TÝDNY brand promo + cart remarketing dveří.</li>
+          <li><strong>ŽIADNE regál-specific kreatívy v CZ.</strong></li>
+          <li>OBI CZ Meta strategy je remarketing + brand awareness, nie product push.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=obi&search_type=keyword_unordered" target="_blank">Otvor OBI v Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card specialist-competitor">
+      <div class="card-head">
+        <div>
+          <h3>ČeskéRegály.cz — 0 aktívnych Meta reklám</h3>
+          <div class="url">fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-specialist">Špecialista</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li>Žiadne aktívne Meta reklamy pod brand-om ceskeregaly.cz.</li>
+          <li>Search vrátil iba 4 výsledky, z toho 2 sú Trestles, 1 chorvátska firma Bravarija Piljek, 1 osobný marketplace inzerát.</li>
+          <li><strong>Potvrdená hypotéza.</strong> ČeskéRegály silný v organic SEO (top spot), slabý v paid Meta. Voľný priestor pre Mamutex.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=%C4%8Desk%C3%A9%20reg%C3%A1ly&search_type=keyword_unordered" target="_blank">Otvor ČeskéRegály v Meta Ads Library</a>
+      </div>
+    </div>
+
+    <div class="card specialist-competitor">
+      <div class="card-head">
+        <div>
+          <h3>Regaly-NET.cz — 0 aktívnych Meta reklám</h3>
+          <div class="url">fetched 13. 5. 2026</div>
+        </div>
+        <span class="badge badge-specialist">Špecialista</span>
+      </div>
+      <div class="card-section">
+        <div class="label">Kľúčové observations</div>
+        <ul>
+          <li>Search 'regaly-net' vrátil iba spam romance novely (keyword 'regal' match na 'shelf' v copy).</li>
+          <li>Skutočná regaly-net.cz brand strana nemá aktívne Meta reklamy.</li>
+          <li><strong>Confirmed gap.</strong> Regaly-NET má agresívnu homepage promo (1+1 ZDARMA, -39 %), ale Meta paid neexistuje. Voľný priestor.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <a class="btn-meta" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CZ&q=regaly-net&search_type=keyword_unordered" target="_blank">Otvor Regaly-NET v Meta Ads Library</a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="sub" style="margin-top:24px;font-style:italic;">Profiregaly, Wexta, e-regaly. Chrome MCP timeout po 8 successful queries (per global rule. po 2 retries STOP a flag). V karty hráčov vyššie sú deep linky, klikni a pozri sám alebo dorazíme v ďalšom kole.</p>
+</section>
+
+<section class="block" id="gap">
+  <h2>4. Gap analýza pre Mamutex.cz</h2>
+  <p class="sub">Kde majú konkurenti náskok, kde Mamutex môže ťahať svoje silné karty a kde reálne stráca v paid kanáloch.</p>
+
+  <div class="gap-grid">
+    <div class="gap-col weakness">
+      <h3>Čo konkurenti tlačia a Mamutex nie</h3>
+      <ul>
+        <li><strong>🎁 Niceboy gift kampaň (Trestles).</strong> 8+ verzií reklamy za 3 týždne. „1 regál = 1 dárek, 2 regály = 2 dárky" scaling. Boostuje AOV. Mamutex ekvivalent nemá.</li>
+        <li><strong>Balíčkovanie 1+1 alebo 2+1.</strong> Regaly-NET a Bazarovéregály to tlačia priamo v Shopping titulkoch.</li>
+        <li><strong>Time-limited code.</strong> Trestles JARO10 „dnes do polnoci -10 %" je urgency lever, ktorý Mamutex nemá.</li>
+        <li><strong>Doprava zdarma threshold v reklame.</strong> Trestles aktívne tlačí „od 2 000 Kč" (znížil z 5 000 Kč). Regaly-NET nad 4 000 Kč. Mamutex toto v Meta nezvýrazňuje.</li>
+        <li><strong>Agresívna percentuálna sleva.</strong> Bazarovéregály -45 až -84 % na homepage. Mamutex 11 až 38 % vyzerá pri porovnaní stredne.</li>
+        <li><strong>Room-by-room targeting.</strong> Bazarovéregály má 4 dedikované angles (kuchyň, koupelna, garáž). Mamutex zatiaľ iba garage (pneumatiky) a zahrada.</li>
+        <li><strong>Montáž zdarma po celej ČR.</strong> Trestles to má. Service angle ktorý nikto iný nemá. Mamutex ho nepretláča.</li>
+      </ul>
+    </div>
+
+    <div class="gap-col strength">
+      <h3>Čo má Mamutex a konkurenti nie</h3>
+      <ul>
+        <li><strong>MAMUTEX+ vernostný program.</strong> Žiadny iný hráč nemá viditeľný loyalty mechanizmus.</li>
+        <li><strong>Záruka 10 rokov pre registrovaných.</strong> Trestles má 10 rokov ale podmienkové, Mamutex to môže ostrejšie marketovať.</li>
+        <li><strong>Náhradné diely skladom dlhé roky.</strong> Unikátny argument, nikto neuvádza.</li>
+        <li><strong>Storytelling „testováno v praxi".</strong> Editorial lever pre Meta a content.</li>
+        <li><strong>Garance nepoškozeného doručení s výmenou.</strong> Riziko-buster ktorý nikto inde nemá explicitne.</li>
+        <li><strong>Humor differentiator v Meta.</strong> „I náš mamut na něm stojí" a „Ferrari mezi regály" sú originálne kreatívne angles, ktoré Bazarovéregály ani Hornbach v regále nemajú.</li>
+        <li><strong>STOW Premium séria 14 let záruky a EU výroba.</strong> Nikto v segmente nedáva 14 rokov záruku ani EU origin tak agresívne.</li>
+      </ul>
+    </div>
+
+    <div class="gap-col paid">
+      <h3>Kde Mamutex stráca v paid</h3>
+      <ul>
+        <li><strong>Žiadny vlastný text ad na „regály".</strong> Profiregaly a Wexta tam tlačia a zachytávajú lower-funnel intent ktorý Shopping nesplňuje.</li>
+        <li><strong>Shopping cez Mangolio price feed</strong> namiesto vlastného Merchant Center feedu. Platí marže price comparison sajtu.</li>
+        <li><strong>Žiadne time-limited urgency.</strong> Žiadny kód, žiadny countdown, žiadne „dnes do polnoci".</li>
+        <li><strong>Akcia 11 až 38 %</strong> v hero je slabšia než Bazarovéregály 45 až 84 %. CTR handicap v Shopping.</li>
+        <li><strong>Žiadne % zľavy v Meta reklamách.</strong> Mamutex má homepage promo, ale Meta kreatívy ho nepremietajú. Discount strategy nie je harmonizovaná naprieč kanálmi.</li>
+        <li><strong>Mamutex+ benefit slabo prezentovaný v Meta hero.</strong> Spomenutý ako benefit bullet, nie ako hlavný hook reklamy.</li>
+        <li><strong>Trestles dominuje gift mechanikou.</strong> Niceboy darček ku regálu beží 3 týždne s 8+ kreatívami. Vyzerá to že im to funguje. Mamutex nemá ekvivalent.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="recs">
+  <h2>5. Odporúčania, čo dať do reklamy</h2>
+  <p class="sub">Osem konkrétnych mechaník, ktoré Mamutex môže nasadiť behom 2 až 6 týždňov. Každá má jasný formát, logiku a očakávaný impact. Posledné tri sú postavené priamo na Meta Ads findings z dnešnej analýzy (room-by-room, % zľavy do Meta, counter k Trestles Niceboy).</p>
+
+  <div class="recs">
+
+    <div class="rec">
+      <div class="rec-num">1</div>
+      <div>
+        <h3>MAMUTEX10 kód s -10 % exklusiv pre členov</h3>
+        <p>Trestles JARO10 funguje ako urgency lever bez ničenia margin. Mamutex má MAMUTEX+ vernostný program, ktorý nikto iný nemá. Monetizuj ho cez exklusiv kód a paralelne stavaj email list cez signup pre kód.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">Banner na homepage, sticky countdown, Shopping title prefix „AKCIA MAMUTEX10", paid Meta na member acquisition.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Cenová hra bez margin damage, zároveň ťaháš ľudí do CRM a buduješ repeat-buyer base.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">+15 až +25 % CTR na text ade a Shopping, lift conversion u registrovaných o 8 až 12 %.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rec">
+      <div class="rec-num">2</div>
+      <div>
+        <h3>Balíček 2+1 ZDARMA alebo 5-pack za cenu 4 pre bestseller</h3>
+        <p>Regaly-NET a Bazarovéregály toto silne tlačia. Mamutex má sériu klasik regálov v akcii, prirodzený fit. Boostne AOV bez nutnosti znížiť listing cenu.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">Akcia 2 ks v 1 košíku za cenu 1,7. Alebo 5-pack za cenu 4 ks. Title v Shopping AKCIA 2+1 alebo 5-PACK ZDARMA SADA.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Heavy users a B2B kupujú vo viac kusoch. Bundling násobí AOV a redukuje CPA percentuálne.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">AOV lift +30 až +80 % na zasiahnutej transakcii. Shopping CTR +10 až +20 %.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rec">
+      <div class="rec-num">3</div>
+      <div>
+        <h3>Spustiť text ad kampaň na „regály" a „kovové regály"</h3>
+        <p>Profiregaly a Wexta majú text ad pozície na top SERP zadarmo, lebo Mamutex tam nebiduje. Headline môže byť „Záruka 10 let na regály MAMUTEX+ s -10 % exklusiv kódom". Sitelinks na use-case rozdelenie ako Wexta robí.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">RSA s 15 headlinov a 4 popismi, sitelinks na Garáž, Sklep, Obchod, Domácnosť. Callout extensions Záruka 10 let a Doprava nad 2 500 Kč zdarma.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Shopping nezachytí info-research a configurator intent. Text ad doplní pokrytie SERPu o nižšie pásmo a brand education.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">+20 až +35 % nových klikov na regály query, ktoré teraz idú konkurencii. Brand search rast.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rec">
+      <div class="rec-num">4</div>
+      <div>
+        <h3>Doprava zdarma nad 2 500 Kč ako trvalý hook</h3>
+        <p>Hornbach má 1 500 Kč, Regaly-NET 4 000 Kč, Bauhaus tiež. Mamutex má AOV pravdepodobne nad 1 500, threshold 2 500 zvyšuje aj AOV a zároveň pridáva trvalý promo signal do každého kanála.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">Sticky bar v hlavičke, Shopping callout extension „Doprava zdarma nad 2 500 Kč", kalkulačka v košíku, Meta carousel s 1 slide o doprave.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Threshold-based free shipping je proven pattern. Kupujúci dobalia do košíka aby trafili threshold.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">+5 až +10 % conversion rate, AOV lift na zasiahnutých objednávkach o 8 až 15 %.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rec">
+      <div class="rec-num">5</div>
+      <div>
+        <h3>Room-by-room Meta Ads kreatívy (kuchyň, koupelna, dílna, sklep, obchod)</h3>
+        <p>Bazarovéregály má systematický room-by-room pattern v Meta (kuchyň, koupelna, garáž, kuchyň). Mamutex zatiaľ pokrýva garáž (pneumatiky) a zahradu. Doplniť ďalšie miestnosti a rozšíriť kreatívnu maticu o 5x.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">5 dedikovaných kreatív pre 5 use case priestorov. Každá s konkrétnym pain pointom miestnosti („čistenie kuchyne", „chaos v sklepe"), produktovým fitom a CTA na use-case category na webe.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Meta Algorithm potrebuje variability. Bazarovéregály už dokázal že room targeting funguje. Mamutex môže rovnaký princíp aplikovať so svojím humor a kvalita brandom.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">Lift CPM efficiency o 15 až 25 % cez vyššiu ad relevance. Vyšší reach v nových audience segmentoch.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rec">
+      <div class="rec-num">6</div>
+      <div>
+        <h3>Harmonizovať homepage % zľavu do Meta kreatív</h3>
+        <p>Aktuálne má Mamutex homepage promo „11 až 38 %" ale Meta reklamy zľavu vôbec neukazujú. Bazarovéregály má rovnaký nesúlad. Toto je free win. Vziať existujúce homepage promo a premiestniť ho do hero textu Meta ad alebo na image overlay.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">Aktualizovať top 3 Meta kreatívy s overlay „Výprodej KLASIK -38 %" alebo „Akce do 30. 5. 2026". Carousel s reálnymi sale produktmi a strikethrough cenou.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Meta paid traffic teraz vidí brand reklamu, ale na webe natrafí na akciu. Mismatch znižuje conversion. Konzistentný discount signal naprieč kanálmi zvýši CR a CTR.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">+10 až +20 % CTR na zaaktívnené kreatívy. Vyšší conversion rate o 5 až 8 % cez zladený messaging.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rec">
+      <div class="rec-num">7</div>
+      <div>
+        <h3>Counter-mechanika voči Trestles Niceboy dárku — Mamutex+ exklusiv bundle</h3>
+        <p>Trestles tlačí Niceboy gift kampaň ako dominantnú stratégiu (8+ verzií reklamy za 3 týždne). Mamutex môže odpovedať vlastnou bundle mechanikou ktorá ťaží z MAMUTEX+ programu. Napríklad „K regálu zdarma sada plastových boxov v hodnote 590 Kč pre MAMUTEX+ členov". Lacnejšie ako Niceboy + buduje program adopciu + ostáva v core ponuke.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">Meta carousel video „K regálu zdarma." Hero overlay s gift mockom. CTA „Zaregistruj sa do MAMUTEX+ a získaj zdarma sadu boxov 590 Kč ku regálu." Sticky bar na homepage.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Trestles platí Niceboy 700 až 1 500 Kč za kus. Mamutex môže dať vlastné príslušenstvo (boxy, vešiaky) so storage cost 100 až 200 Kč. Marža lepšia + cross-sell base + program growth.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">Odpoveď konkurencii v rovnakom segmente. AOV lift +20 až +40 %. Boost member acquisition o 30 až 50 % na zasiahnutej cohort.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rec">
+      <div class="rec-num">8</div>
+      <div>
+        <h3>Vlastný Google Shopping feed cez Merchant Center, nie Mangolio</h3>
+        <p>3 zo 7 top Shopping pozícií na regály patrí Mamutexu cez Mangolio price comparison feed. To znamená Mamutex platí Mangolio za click, nie priamo Google. Vlastný feed by ušetril 20 až 40 % CPC a otvoril PMax.</p>
+        <div class="rec-meta">
+          <div class="item"><div class="label">Formát</div><div class="v">Merchant Center setup, full product feed s GTIN a optimised titles, PMax kampaň s feed only mode, neskôr asset group rozšírenie.</div></div>
+          <div class="item"><div class="label">Logika</div><div class="v">Mangolio si ujedá maržu. Direct relationship s Google = lacnejší CPC, plný funnel viditeľnosť, GA4 atribúcia, PMax leverage.</div></div>
+          <div class="item"><div class="label">Očakávaný impact</div><div class="v">CPC zlepšenie 20 až 40 % na current Shopping traffic. PMax otvára Display, YouTube a Discovery siete.</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="block" id="next">
+  <h2>6. Ďalšie kroky</h2>
+  <p class="sub">Čo treba spraviť aby tento dashboard prešiel z prototypu do živej rutiny.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-section">
+        <div class="label">Manuálne overiť cez Meta Ads Library</div>
+        <ul>
+          <li>Klikni FB linky v každej karte hráča a pozri si aktívne reklamy.</li>
+          <li>Pre každého. ktorý formát (image, video, carousel), aký creative angle, aké CTA, kedy spustená.</li>
+          <li>Screenshot top 3 reklamy do priečinka <code>data/meta-screenshots/</code>.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Schváliť Chrome MCP permission</div>
+        <div class="value">Ak schváliš v Chrome extension UI doménu <code>www.facebook.com</code>, viem Meta Ads vytiahnuť automaticky aj texty aj kreatívy.</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-section">
+        <div class="label">Rozšírenie monitoringu</div>
+        <ul>
+          <li>Pridať keyword „úložné systémy", „police", „skladové regály" do SERP scrapu.</li>
+          <li>Týždenný refresh dashboardu (cron job, sticky changelog so „zmenami od posledného behu").</li>
+          <li>Pridať Mamutex SoV % v Shopping a text ad sledovať trend.</li>
+        </ul>
+      </div>
+      <div class="card-section">
+        <div class="label">Premena na produkt pre ďalších klientov</div>
+        <div class="value">Workflow je reusable. Pre Aquapond, Nebshop, Velvesa stačí zmeniť seed brand a keyword a dashboard vyrobíme za 60 minút.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="col">
+      <img class="logo-dark" src="https://www.dexfinity.com/wp-content/uploads/2021/03/Logo-Small-Dark-Landscape@2x.png" alt="Dexfinity">
+      <p>Promo Intelligence dashboard pripravený tímom Dexfinity pre eshop Mamutex.cz. Aktualizované 13. 5. 2026.</p>
+      <div class="tagline">Go Beyond</div>
+    </div>
+    <div class="col">
+      <h4>Kontakt</h4>
+      <p><a href="mailto:hello@dexfinity.com">hello@dexfinity.com</a></p>
+      <p><a href="tel:+421918435105">+421 918 435 105</a></p>
+    </div>
+    <div class="col">
+      <h4>Zdroje dát</h4>
+      <p>WebFetch homepages</p>
+      <p>Google.cz SERP</p>
+      <p>Meta Ads Library (linky)</p>
+    </div>
+    <div class="col">
+      <h4>Workflow</h4>
+      <p>Brand seed + keyword scrape</p>
+      <p>SERP bidders extract</p>
+      <p>Gap analýza + recommendations</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Dexfinity s.r.o. Všetky práva vyhradené.</span>
+    <span>Vygenerované 13. 5. 2026 · Verzia 1.0 prototyp</span>
+  </div>
+</footer>
+
+</body>
+</html>
